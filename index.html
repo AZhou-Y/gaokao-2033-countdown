@@ -108,6 +108,14 @@
       letter-spacing: 0.02em;
     }
 
+    .days-unit {
+      margin-left: 0.12em;
+      font-family: "KaiTi", "STKaiti", "Kaiti SC", "楷体", serif;
+      font-size: 0.32em;
+      letter-spacing: 0.18em;
+      vertical-align: 0.18em;
+    }
+
     .units {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -165,6 +173,7 @@
     }
 
     .done .days-number { font-size: clamp(2rem, 10vw, 2.6rem); letter-spacing: 0.12em; }
+    .done .days-unit { display: none; }
   </style>
 </head>
 <body>
@@ -175,7 +184,7 @@
 
     <section class="days-block" aria-live="polite">
       <p class="days-label" id="daysLabel">还剩</p>
-      <div class="days-number" id="days">--</div>
+      <div class="days-number"><span id="days">--</span><span class="days-unit" id="daysUnit">天</span></div>
     </section>
 
     <section class="units" id="units">
