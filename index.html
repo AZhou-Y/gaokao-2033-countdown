@@ -151,9 +151,9 @@
       margin-top: 28px;
       text-align: center;
       color: var(--ink-soft);
-      font-size: 0.86rem;
-      letter-spacing: 0.08em;
-      line-height: 1.7;
+      font-size: 0.98rem;
+      letter-spacing: 0.16em;
+      line-height: 1.9;
     }
 
     .seal {
@@ -193,7 +193,7 @@
       <div class="unit"><strong id="seconds">--</strong><span>秒</span></div>
     </section>
 
-    <p class="footer" id="footer">按北京时间计算，每秒更新。</p>
+    <p class="footer" id="footer">长风破浪会有时，<br>直挂云帆济沧海。</p>
     <div class="seal">金榜<br>题名</div>
   </main>
 
@@ -223,7 +223,7 @@
         els.daysLabel.textContent = "已经到来";
         els.days.textContent = "高考开始";
         els.units.hidden = true;
-        els.footer.textContent = "祝考试顺利。";
+        els.footer.innerHTML = "长风破浪会有时，<br>直挂云帆济沧海。";
         return;
       }
 
